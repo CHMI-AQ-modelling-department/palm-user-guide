@@ -58,9 +58,6 @@ The repository is organized according to the workflow presented in the user guid
 - **static_driver/**  
   Configuration files and scripts for PALM-GeM
 
-- **emissions/**  
-  Scripts and configuration related to emission preprocessing (e.g. FUME)
-
 - **transportation/**  
   Scripts for traffic intensity and transport inputs
 
