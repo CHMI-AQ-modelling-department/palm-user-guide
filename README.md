@@ -64,6 +64,12 @@ The repository is organized according to the workflow presented in the user guid
 - **user_guide/**
   - **pdf/**  
     Final PDF version of the PALM User Guide
+  - **docx/**  
+    Word (DOCX) version of the PALM User Guide
+  - **html/**  
+    HTML version of the PALM User Guide, packaged as a ZIP archive
+  - **md/**  
+    Markdown version of the PALM User Guide, packaged as a ZIP archive
   - **latex/**  
     LaTeX source files of the user guide
   - **miscellaneous/**  
