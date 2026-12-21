@@ -47,13 +47,13 @@ Instead, it serves as a collection of:
 
 The repository is organized according to the workflow presented in the user guide:
 
-- **user_guide/**
-  - **pdf/**  
-    Final PDF version of the PALM User Guide
-  - **latex/**  
-    LaTeX source files of the user guide
-  - **miscellaneous/**  
-    Additional materials (e.g. suggested readings)
+- **palm_configuration/**  
+  Sample YAML and configuration files
+
+- **post_processing/**  
+  - **time_series_analysis/**  
+  - **spatial_distributions/**  
+  - **utilities/**  
 
 - **static_driver/**  
   Configuration files and scripts for PALM-GeM
@@ -61,13 +61,13 @@ The repository is organized according to the workflow presented in the user guid
 - **transportation/**  
   Scripts for traffic intensity and transport inputs
 
-- **post_processing/**  
-  - **time_series_analysis/**  
-  - **spatial_distributions/**  
-  - **utilities/**  
-
-- **palm_configuration/**  
-  Sample YAML and configuration files
+- **user_guide/**
+  - **pdf/**  
+    Final PDF version of the PALM User Guide
+  - **latex/**  
+    LaTeX source files of the user guide
+  - **miscellaneous/**  
+    Additional materials (e.g. suggested readings)
 
 Each file is referenced in the guide where it is used.
 
